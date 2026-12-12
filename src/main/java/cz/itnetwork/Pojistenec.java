@@ -4,7 +4,7 @@ package cz.itnetwork;
  * Reprezentuje pojištěného a ověřuje základní údaje při jeho vytvoření.
  */
 public record Pojistenec(String jmeno, String prijmeni, int vek, String telefon) {
-    public static final int MAX_VEK = 150;
+    public static final int MAX_VEK = 120;
 
     public Pojistenec {
         jmeno = overNeprazdne(jmeno, "Jméno");

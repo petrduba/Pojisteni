@@ -71,8 +71,8 @@ public class EvidenceAplikace {
 
     private int nactiVek() {
         int vek;
-        while ((vek = nactiCeleCislo("Věk: ")) < 0 || vek > Pojistenec.MAX_VEK) {
-            System.out.println("Věk musí být celé číslo od 0 do " + Pojistenec.MAX_VEK + ".");
+        while ((vek = nactiCeleCislo("Věk: ")) < 1 || vek > Pojistenec.MAX_VEK) {
+            System.out.println("Věk musí být celé číslo od 1 do " + Pojistenec.MAX_VEK + ".");
         }
         return vek;
     }
